@@ -1,0 +1,36 @@
+# Environment Variables (Highly Sensitive)
+.env
+
+# Virtual Environment
+venv/
+.venv/
+env/
+ENV/
+bin/
+lib/
+share/
+include/
+pyvenv.cfg
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# VS Code / IDE settings
+.vscode/
+.idea/
+
+# Local Project Logs
+logs/
+*.log
+
+# Temporary / Scratch Files
+test_*.py
+scratch_*.py
+*.bak
+*.tmp
+temp/
